@@ -30,3 +30,8 @@ class MyUser(HttpUser):
     def modify_state(self):
         """Testing the endpoint getAllTask."""
         self.client.put("/changeStateTask/todo/1")
+
+    @task
+    def delete_task(self):
+        """Testing the endpoint deleteTask."""
+        self.client.delete("/deleteTask/1")
